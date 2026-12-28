@@ -9,7 +9,7 @@ The machine's own 8-bit processor (a Motorola 68HC08 from 2003) runs the whole g
 ## Read this first
 
 - **This is a complete program for its own chip.** It holds none of the machine maker's code. With it in the EPROM socket the machine is a game console and **makes no coffee**. Put the original EPROM back to get your espresso machine back.
-- **It has only been tested in the emulator.** The version in the photos was built into the machine's own firmware, which can't be shared. This one replaces the two things it borrowed from that firmware: the restart and the keypad reading. The display firmware here compiles, and was checked with recorded games on a PC. This trimmed version hasn't been on a real display yet.
+- **The game runs on the real machine. This repackaged copy hasn't been on one yet.** The version in the photos is built into the machine's own firmware, which can't be shared. This copy has been tested in the emulator. It replaces the two things it borrowed from that firmware: the restart and the keypad reading. The display firmware here compiles, and was checked with recorded games on a PC. This trimmed version hasn't been on a real display yet.
 - **Known issue:** on the real machine the earlier version sometimes froze for a while and then carried on by itself. The cause hasn't been found, and it may still be here.
 - It is written for one board: La Cimbali 445.257.040, with an MC68HC08AZ0 processor and a 27C010 EPROM in a socket. On any other board, pins mean different things. Don't try it.
 - While it runs, the heater is held off, and all valve and pump outputs are held at zero and rewritten every half second.

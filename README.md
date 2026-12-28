@@ -1,4 +1,4 @@
-# La Cimbali M29 no-heat fault fixed by reverse engineering the firmware, and now it plays a DOOM clone
+# La Cimbali M29 Selectron no-heat fault fixed by reverse engineering the firmware, and now it plays a DOOM clone
 
 *This is the full story of the repair. The tools, board maps and game that came out of it are in this repository too: see [what's here](#whats-in-this-repository), and read the [safety notes](#safety) before you open a machine.*
 
@@ -10,7 +10,7 @@ It started as a repair. I bought two non-working La Cimbali M29 Selectrons and m
 
 With board 2 installed, the machine worked for several years. Then the failures started: it would run for days, then refuse to heat for anywhere from a day to a week, then recover on its own. The cause was a dead battery inside board 2's real-time clock chip. The firmware trusts that clock for its automatic on/off timer. With the clock wrong, it put the machine in standby: no heat, dead buttons, no fill, and no message, because this model has no display.
 
-**If your M29 does this and its board has a clock chip, unplug the machine, pull the chip out of its socket, and try again.** On board 2's firmware (5348.002, version 3.0.0.0) the machine runs fine with that socket empty.
+**If your M29 Selectron does this and its board has a clock chip, unplug the machine, pull the chip out of its socket, and try again.** On board 2's firmware (5348.002, version 3.0.0.0) the machine runs fine with that socket empty.
 
 This may be a very niche problem. Of my two logic boards, only board 2 has a clock chip. Board 1 was built without it, so it can't fail this way. The method should still be useful for other faults.
 
@@ -20,7 +20,7 @@ I did the bench work. Claude Code, an AI coding assistant, did the disassembly, 
 
 ## 1. The machine and the symptoms
 
-It's a two-group M29 Selectron, electric, heat exchanger, 3,500 W element, on an external power timer. The knob has three positions: off, 1 (controls and fill) and 2 (adds heat).
+It's an M29 Selectron, which isn't the same machine as the plain M29. Mine is a two-group electric heat exchanger machine with a 3,500 W element, on an external power timer. The knob has three positions: off, 1 (controls and fill) and 2 (adds heat).
 
 ![The machine, before I added the screen](docs/images/01_machine.jpg)
 
@@ -321,7 +321,7 @@ It's PETG, 69 x 101 x 17 mm, held together with four M3 screws, and takes about 
 
 On my machine, holding one button while switching on starts it instead of making coffee. The game runs on board 2's own 8-bit processor, with the brew buttons as the controls. The ESP32 only draws the picture. During a game the heater is held off and every valve and pump output is held at zero.
 
-**The version in this repository is different:** a stand-alone program for its own chip, with none of Cimbali's code. With that chip in the socket, the machine is a game console and makes no coffee until its own EPROM is back in. It has been tested in the emulator only. See [dark-roast/](dark-roast).
+**The version in this repository is different:** a stand-alone program for its own chip, with none of Cimbali's code. With that chip in the socket, the machine is a game console and makes no coffee until its own EPROM is back in. The game itself runs on my machine. This repackaged copy has been tested in the emulator, but not yet on a real board. See [dark-roast/](dark-roast).
 
 ![DARK ROAST running on board 2, in the machine](docs/images/21_game_on_machine.jpg)
 

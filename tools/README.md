@@ -4,7 +4,7 @@
 |---|---|
 | [t48/](t48) | Chip readers for the XGecu T48 programmer |
 | [trace/](trace) | Circuit board tracing from photos |
-| `emu.py`, `hc08emu/` | Emulator for the Motorola 68HC08AZ, with the parts around it on the two M29 boards |
+| `emu.py`, `hc08emu/` | Emulator for the Motorola 68HC08AZ, with the parts around it on the two M29 Selectron boards |
 | `dis08.py` | Disassembler for 68HC08 programs |
 
 No firmware is included. Use these on a dump of a chip you own, and check what the law where you live allows.
