@@ -1,0 +1,63 @@
+net,pins,confidence,how
+AC_IN_A,Y5A.3 PD1.2 C16.2,near,"PD1.2 -> long bottom trace -> Y5A.3 (single region, traced). C16.2 has a short stub that stops at Y5A.3's pad ring."
+C16_Y5A4,C16.1 Y5A.4,near,"large bottom region from C16.1 (with several vias toward the PD1/U1 area) ends at Y5A.4's pad ring. C16 is then a capacitor across Y5A.3/Y5A.4, the AC supply pair."
+PTC5_C22,PTC5.2 C22.1,auto,bottom copper around mounting hole H4
+C15_Y5A1,C15.2 Y5A.1,near,trace from C15.2 ends at Y5A.1 pad ring
+Y5A_11_14,Y5A.11 Y5A.12 Y5A.13 Y5A.14,auto,"the four bottom pins of Y5A are joined by one wide bottom pour (probably the common supply leg for the loads); the scan also merges this pour with much of the board edge, which is NOT trusted"
+OUT_Y5A6,TR2.1 Y5A.6,near,"TR2.1 trace runs right/down (vias at 153.7,27.6 and 153.8,38.6) and ends at Y5A.6"
+OUT_Y5A7,TR9.3 Y5A.7,near,TR9.3 trace runs right and ends at Y5A.7
+OUT_Y5A8,TR10.3 Y5A.8,near,TR10.3 trace runs right and ends at Y5A.8
+OUT_Y5B5,TR12.3 Y5B.5,near,TR12.3 trace runs right/down and ends at Y5B.5
+OUT_Y5B4,TR5.1 TR12.1 Y5B.4,auto,one bottom region from TR5.1 across to TR12.1 and Y5B.4
+TR5_TR11,TR5.2 TR11.2,auto,straight bottom trace between the middle (tab) pins
+TR2_TR8,TR2.2 TR8.2,near,TR2.2 trace runs right along y=31 to TR8.2
+Y5B_2_7,Y5B.2 Y5B.7,auto,bottom trace between the two Mini-Fit pins
+SW1_1,SW1.1 RR6.4,auto,each DIP-switch pin to one resistor-network pin
+SW1_2,SW1.2 RR6.5,auto,each DIP-switch pin to one resistor-network pin
+SW1_3,SW1.3 RR6.6,auto,each DIP-switch pin to one resistor-network pin
+SW1_4,SW1.4 RR6.7,auto,each DIP-switch pin to one resistor-network pin
+SW1_5,SW1.5 RR6.8,auto,each DIP-switch pin to one resistor-network pin
+SW1_6,SW1.6 RR6.9,auto,each DIP-switch pin to one resistor-network pin
+SW1_COM,SW1.7 SW1.8 SW1.10 SW1.11 SW1.12,auto,common side of the DIP switch (SW1.9 not resolved in the scan; probably also on this net)
+Y8_1_2_6,Y8.1 Y8.2 Y8.6,auto,bottom copper
+R126_R127,R126.2 R127.2,auto,bottom copper
+C18_R128,C18.2 R128.2,auto,bottom copper
+Y3_5_7,Y3.5 Y3.7,auto,bottom copper
+Y4_14_15,Y4.14 Y4.15,auto,bottom copper
+Y6_8_10,Y6.8 Y6.10,auto,bottom copper
+CH1_LED,R90.2 U15.1,traced,820R LED resistor -> opto pin 1
+CH1_A,U15.4 R91.1,traced,opto pin 4 -> upper resistor of the pair
+CH1_B,U15.3 R92.1,traced,opto pin 3 -> lower resistor of the pair
+CH2_LED,R93.2 U16.1,traced,820R LED resistor -> opto pin 1
+CH2_A,U16.4 R94.1,pattern,opto pin 4 -> upper resistor of the pair
+CH2_B,U16.3 R95.1,traced,opto pin 3 -> lower resistor of the pair
+CH3_LED,R96.2 U17.1,traced,820R LED resistor -> opto pin 1
+CH3_A,U17.4 R97.1,traced,opto pin 4 -> upper resistor of the pair
+CH3_B,U17.3 R98.1,traced,opto pin 3 -> lower resistor of the pair
+CH4_LED,R99.2 U18.1,pattern,820R LED resistor -> opto pin 1
+CH4_A,U18.4 R100.1,pattern,opto pin 4 -> upper resistor of the pair
+CH4_B,U18.3 R101.1,pattern,opto pin 3 -> lower resistor of the pair
+CH5_LED,R102.2 U19.1,traced,820R LED resistor -> opto pin 1
+CH5_A,U19.4 R103.1,pattern,opto pin 4 -> upper resistor of the pair
+CH5_B,U19.3 R104.1,traced,opto pin 3 -> lower resistor of the pair
+CH6_LED,R105.2 U20.1,pattern,820R LED resistor -> opto pin 1
+CH6_A,U20.4 R106.1,pattern,opto pin 4 -> upper resistor of the pair
+CH6_B,U20.3 R107.1,traced,opto pin 3 -> lower resistor of the pair
+CH7_LED,R108.2 U21.1,pattern,820R LED resistor -> opto pin 1
+CH7_A,U21.4 R109.1,pattern,opto pin 4 -> upper resistor of the pair
+CH7_B,U21.3 R110.1,traced,opto pin 3 -> lower resistor of the pair
+CH8_LED,R111.2 U22.1,pattern,820R LED resistor -> opto pin 1
+CH8_A,U22.4 R112.1,pattern,opto pin 4 -> upper resistor of the pair
+CH8_B,U22.3 R113.1,traced,opto pin 3 -> lower resistor of the pair
+CH9_LED,R114.2 U23.1,pattern,820R LED resistor -> opto pin 1
+CH9_A,U23.4 R115.1,traced,opto pin 4 -> upper resistor of the pair
+CH9_B,U23.3 R116.1,pattern,opto pin 3 -> lower resistor of the pair
+CH10_LED,R117.2 U24.1,pattern,820R LED resistor -> opto pin 1
+CH10_A,U24.4 R118.1,pattern,opto pin 4 -> upper resistor of the pair
+CH10_B,U24.3 R119.1,traced,opto pin 3 -> lower resistor of the pair
+CH11_LED,R120.2 U25.1,pattern,820R LED resistor -> opto pin 1
+CH11_A,U25.4 R121.1,traced,opto pin 4 -> upper resistor of the pair
+CH11_B,U25.3 R122.1,pattern,opto pin 3 -> lower resistor of the pair
+CH12_LED,R123.2 U26.1,pattern,820R LED resistor -> opto pin 1
+CH12_A,U26.4 R124.1,pattern,opto pin 4 -> upper resistor of the pair
+CH12_B,U26.3 R125.1,pattern,opto pin 3 -> lower resistor of the pair

@@ -1,0 +1,44 @@
+menu "Game display"
+    choice SB_TARGET
+        prompt "Display"
+        default SB_CYD
+        config SB_CYD
+            bool "ESP32 CYD display on HSPI, serial in on UART2"
+        config SB_QEMU
+            bool "QEMU: esp_lcd_qemu_rgb virtual panel, serial in on UART0"
+    endchoice
+    choice SB_PANEL
+        prompt "CYD panel controller"
+        depends on SB_CYD
+        default SB_PANEL_ST7789
+        help
+            CYDs ship with either chip. RDDID (04h) = 81 81 B3 and D3h = 0 is an ST7789;
+            D3h = 00 93 41 is an ILI9341. The wrong choice gives a blank or wrong picture.
+        config SB_PANEL_ST7789
+            bool "ST7789"
+        config SB_PANEL_ILI9341
+            bool "ILI9341"
+    endchoice
+    config SB_BACKLIGHT_GPIO
+        int "Backlight GPIO"
+        depends on SB_CYD
+        default 27 if SB_PANEL_ST7789
+        default 21
+        help
+            27 on the 3.2in LCDWIKI E32R32P (ST7789), 21 on the ESP32-2432S028R.
+    config SB_RX_GPIO
+        int "Serial input GPIO (from board 2)"
+        depends on SB_CYD
+        default 21 if SB_PANEL_ST7789
+        default 27
+        help
+            Must not be the backlight pin.
+    choice SB_THEME
+        prompt "Look of the game"
+        default SB_THEME_FREEDOOM
+        config SB_THEME_FREEDOOM
+            bool "Walls and weapon from Freedoom, grumpy coffee monsters"
+        config SB_THEME_COFFEE
+            bool "Everything drawn for this game (burnt coffee beans)"
+    endchoice
+endmenu

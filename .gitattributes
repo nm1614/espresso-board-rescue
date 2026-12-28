@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+*.png binary
+*.stl binary
+*.pdf binary
+dark-roast/screen/core/assets.c linguist-generated
+dark-roast/screen/core/assets_fb.c linguist-generated

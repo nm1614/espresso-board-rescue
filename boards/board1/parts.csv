@@ -1,0 +1,303 @@
+ref,value / identification,confidence,block,footprint,x_mm,y_mm,position_is,note
+C49,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,17.5,94.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C50,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,35.5,92.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C51,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,35.5,95.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C52,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,35.5,97.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C53,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,35.5,100.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C54,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,43.0,99.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C55,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,16.0,104.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C56,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,22.5,104.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C57,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,26.5,104.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C58,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,12.0,114.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C59,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,16.5,114.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C60,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,20.5,114.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C61,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,25.0,114.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C62,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,48.5,113.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C63,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,45.5,98.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C64,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,49.0,98.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C65,C (unmarked),guess,analog,Capacitor_SMD:C_1206_3216Metric,61.5,99.5,centre,unmarked ceramic chip capacitor; value unknown. 
+D4,SMD LED? (translucent body),guess,analog,LED_SMD:LED_1206_3216Metric,67.5,99.5,centre,
+Q3,SOT-23 transistor,guess,analog,Package_TO_SOT_SMD:SOT-23,41.5,95.0,centre,
+Q4,SOT-23 transistor,guess,analog,Package_TO_SOT_SMD:SOT-23,46.5,110.0,centre,
+Q5,SOT-23 transistor,guess,analog,Package_TO_SOT_SMD:SOT-23,50.5,110.0,centre,
+Q6,SOT-23 transistor,guess,analog,Package_TO_SOT_SMD:SOT-23,58.0,98.5,centre,
+R28,2.7k,likely,analog,Resistor_SMD:R_1206_3216Metric,11.5,84.0,centre,"marking ""272"". "
+R29,100,likely,analog,Resistor_SMD:R_1206_3216Metric,11.5,86.7,centre,"marking ""1000"". "
+R30,120,likely,analog,Resistor_SMD:R_1206_3216Metric,11.5,89.3,centre,"marking ""121"". "
+R31,100,likely,analog,Resistor_SMD:R_1206_3216Metric,11.5,92.0,centre,"marking ""1000"". "
+R32,2.7k,likely,analog,Resistor_SMD:R_1206_3216Metric,11.5,93.7,centre,"marking ""272"". "
+R33,75,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,83.0,centre,"marking ""750"". "
+R34,1k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,86.0,centre,"marking ""102"". "
+R35,1k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,88.5,centre,"marking ""102"". "
+R36,1k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,91.0,centre,"marking ""102"". "
+R37,100k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,93.7,centre,"marking ""104"". "
+R38,100k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,96.0,centre,"marking ""104"". "
+R39,100k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,98.5,centre,"marking ""104"". "
+R40,100k,read,analog,Resistor_SMD:R_1206_3216Metric,27.5,101.0,centre,"marking ""104"". "
+R41,10k,read,analog,Resistor_SMD:R_1206_3216Metric,22.5,94.5,centre,"marking ""103"". "
+R42,10k,read,analog,Resistor_SMD:R_1206_3216Metric,41.0,93.0,centre,"marking ""103"". "
+R43,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,40.5,99.0,centre,marking not legible. 
+R44,470k,likely,analog,Resistor_SMD:R_1206_3216Metric,41.0,105.0,centre,"marking ""474"". "
+R45,2.2k,read,analog,Resistor_SMD:R_1206_3216Metric,44.0,105.0,centre,"marking ""222"". "
+R46,1k,read,analog,Resistor_SMD:R_1206_3216Metric,47.5,105.0,centre,"marking ""102"". "
+R47,100,read,analog,Resistor_SMD:R_1206_3216Metric,51.0,105.0,centre,"marking ""101"". "
+R48,2.2k,read,analog,Resistor_SMD:R_1206_3216Metric,58.0,105.0,centre,"marking ""222"". "
+R49,1k,guess,analog,Resistor_SMD:R_1206_3216Metric,20.5,104.5,centre,"marking ""102"". "
+R50,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,44.0,110.0,centre,marking not legible. 
+R51,2.2k,read,analog,Resistor_SMD:R_1206_3216Metric,56.5,110.0,centre,"marking ""222"". "
+R52,22k,read,analog,Resistor_SMD:R_1206_3216Metric,59.5,110.0,centre,"marking ""223"". "
+R53,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,44.5,113.5,centre,marking not legible. 
+R54,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,51.5,113.5,centre,marking not legible. 
+R55,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,54.0,113.5,centre,marking not legible. 
+R56,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,57.0,113.5,centre,marking not legible. 
+R57,unread,guess,analog,Resistor_SMD:R_1206_3216Metric,59.0,113.5,centre,marking not legible. 
+R58,10,read,analog,Resistor_SMD:R_1206_3216Metric,51.5,98.5,centre,"marking ""100"". "
+R59,2.2k,read,analog,Resistor_SMD:R_1206_3216Metric,55.0,98.5,centre,"marking ""222"". "
+R60,1k,read,analog,Resistor_SMD:R_1206_3216Metric,64.5,99.5,centre,"marking ""102"". "
+RR1,Resistor network SIP-9,read,analog,Resistor_THT:R_Array_SIP9,11.1,110.0,pin 1,"silk ""RR1"""
+Q13,SOT-23 transistor (unmarked),guess,aux,Package_TO_SOT_SMD:SOT-23,122.5,109.5,centre,
+Q14,SOT-23 transistor (unmarked),guess,aux,Package_TO_SOT_SMD:SOT-23,127.0,109.5,centre,
+Q15,SOT-23 transistor (unmarked),guess,aux,Package_TO_SOT_SMD:SOT-23,131.5,109.5,centre,
+Q16,SOT-23 transistor (unmarked),guess,aux,Package_TO_SOT_SMD:SOT-23,136.0,109.5,centre,
+Q17,SOT-23 transistor (unmarked),guess,aux,Package_TO_SOT_SMD:SOT-23,140.5,109.5,centre,
+R76,1k,read,aux,Resistor_SMD:R_1206_3216Metric,122.0,96.0,centre,"marking ""102"". "
+R77,1k,read,aux,Resistor_SMD:R_1206_3216Metric,122.0,98.5,centre,"marking ""102"". "
+R78,1k,read,aux,Resistor_SMD:R_1206_3216Metric,122.0,100.5,centre,"marking ""102"". "
+R79,47k,read,aux,Resistor_SMD:R_1206_3216Metric,121.5,105.5,centre,"marking ""473"". "
+R80,47,likely,aux,Resistor_SMD:R_1206_3216Metric,122.5,106.8,centre,"marking ""470"". "
+R81,33,read,aux,Resistor_SMD:R_1206_3216Metric,122.5,112.2,centre,"marking ""330"". "
+R82,47,likely,aux,Resistor_SMD:R_1206_3216Metric,127.0,106.8,centre,"marking ""470"". "
+R83,33,read,aux,Resistor_SMD:R_1206_3216Metric,127.0,112.2,centre,"marking ""330"". "
+R84,47,likely,aux,Resistor_SMD:R_1206_3216Metric,131.5,106.8,centre,"marking ""470"". "
+R85,33,read,aux,Resistor_SMD:R_1206_3216Metric,131.5,112.2,centre,"marking ""330"". "
+R86,47,likely,aux,Resistor_SMD:R_1206_3216Metric,136.0,106.8,centre,"marking ""470"". "
+R87,33,read,aux,Resistor_SMD:R_1206_3216Metric,136.0,112.2,centre,"marking ""330"". "
+R88,47,likely,aux,Resistor_SMD:R_1206_3216Metric,140.5,106.8,centre,"marking ""470"". "
+R89,33,read,aux,Resistor_SMD:R_1206_3216Metric,140.5,112.2,centre,"marking ""330"". "
+BZ1,Murata piezo sounder (~23 mm),read,buzzer,Buzzer_Beeper:Buzzer_D14mm_H7mm_P10mm,25.3,64.7,pin 1,"silk ""BZ1"", body marked ""muRata""; ""+"" mark near pin at top"
+C36,"1uF 50V (""1 50S 4K5"")",read,buzzer,Capacitor_SMD:CP_Elec_4x5.4,9.0,73.5,centre,
+D3,Small SMD part (diode?),guess,buzzer,Diode_SMD:D_SOD-123,36.0,81.5,centre,
+Q2,"Transistor, TO-92 (lying)",guess,buzzer,Package_TO_SOT_THT:TO-92_Inline,40.5,82.5,centre,buzzer driver (inferred from position)
+J2A,3-pad jumper / header,likely,conn,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,66.5,119.5,pin 1,"silk reads ""J2A"" (could be ""U2A"")"
+SW1,6-way DIP switch (C&K SDA06),read,conn,Button_Switch_THT:SW_DIP_SPSTx06_Slide_9.78x17.42mm_W7.62mm_P2.54mm,47.3,14.3,pin 1,"silk ""SW1"", body ""C&K SDA06"""
+Y1,"Wire-to-board header 1x8, right angle (white)",read,conn,Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Horizontal,56.5,119.5,pin 1,"silk ""Y1"", ""1"" at right end"
+Y2,"Wire-to-board header 1x6, right angle (white)",likely,conn,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal,25.2,119.5,pin 1,"silk shows ""Y"" + hidden digit and ""1"" at right end"
+Y3,IDC box header 2x8,likely,conn,Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical,2.8,35.2,pin 1,"silk ""Y3"". Pin-1 corner not verified; 2x8 count from back side."
+Y4,IDC box header 2x10,read,conn,Connector_IDC:IDC-Header_2x10_P2.54mm_Vertical,81.8,119.5,pin 1,"silk ""Y4"", ""1"" mark"
+Y5A,"Molex KK-396 style 1x14 (3.96 mm), outputs",read,conn,Connector_Molex:Molex_KK-396_A-41791-0014_1x14_P3.96mm_Vertical,166.8,24.9,pin 1,"silk ""Y5A"". Pin-1 end not verified."
+Y5B,Molex Mini-Fit Jr style 2x6 (4.2 mm),read,conn,Connector_Molex:Molex_Mini-Fit_Jr_5566-12A_2x06_P4.20mm_Vertical,163.4,101.5,pin 1,"silk ""Y5B"". Pin numbering not verified."
+Y6,IDC box header 2x7,read,conn,Connector_IDC:IDC-Header_2x07_P2.54mm_Vertical,3.0,82.0,pin 1,"silk ""Y6""; silk ""1"" at top"
+Y7,IDC box header 2x5,read,conn,Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical,102.1,73.0,pin 1,"silk ""Y7"""
+Y8,"Pin header 1x6, right angle",likely,conn,Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal,3.0,72.7,pin 1,"silk ""Y8"". Pin-1 end not verified."
+Z1,Jumper pads (2),read,conn,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,2.0,104.5,pin 1,"silk ""Z1""; pitch ~4.5 mm"
+Z2,Jumper pads (2),read,conn,Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical,113.5,120.0,pin 1,"silk ""Z2""; pitch ~5 mm"
+C66,C (unmarked),guess,display,Capacitor_SMD:C_1206_3216Metric,75.5,104.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C67,C (unmarked),guess,display,Capacitor_SMD:C_1206_3216Metric,78.5,104.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C68,C (unmarked),guess,display,Capacitor_SMD:C_1206_3216Metric,82.0,104.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C69,C (unmarked),guess,display,Capacitor_SMD:C_1206_3216Metric,85.5,104.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C70,C (unmarked),guess,display,Capacitor_SMD:C_1206_3216Metric,109.0,68.5,centre,unmarked ceramic chip capacitor; value unknown. 
+Q10,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,108.0,110.0,centre,row of six identical drivers above Y4
+Q11,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,112.0,110.0,centre,row of six identical drivers above Y4
+Q12,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,116.0,110.0,centre,row of six identical drivers above Y4
+Q7,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,96.0,110.0,centre,row of six identical drivers above Y4
+Q8,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,100.0,110.0,centre,row of six identical drivers above Y4
+Q9,SOT-23 transistor (unmarked),guess,display,Package_TO_SOT_SMD:SOT-23,104.0,110.0,centre,row of six identical drivers above Y4
+R61,10k,read,display,Resistor_SMD:R_1206_3216Metric,75.5,108.5,centre,"marking ""103"". "
+R62,10k,read,display,Resistor_SMD:R_1206_3216Metric,78.5,108.5,centre,"marking ""103"". "
+R63,10k,read,display,Resistor_SMD:R_1206_3216Metric,82.0,108.5,centre,"marking ""103"". "
+R64,10k,read,display,Resistor_SMD:R_1206_3216Metric,85.0,108.5,centre,"marking ""103"". "
+R65,4.7k,read,display,Resistor_SMD:R_1206_3216Metric,91.0,105.0,centre,"marking ""472"". "
+R66,1k,read,display,Resistor_SMD:R_1206_3216Metric,95.5,105.0,centre,"marking ""102"". "
+R67,1k,read,display,Resistor_SMD:R_1206_3216Metric,98.5,105.0,centre,"marking ""102"". "
+R68,1k,read,display,Resistor_SMD:R_1206_3216Metric,101.5,105.0,centre,"marking ""102"". "
+R69,1k,read,display,Resistor_SMD:R_1206_3216Metric,104.5,105.0,centre,"marking ""102"". "
+R70,1k,read,display,Resistor_SMD:R_1206_3216Metric,107.5,105.0,centre,"marking ""102"". "
+R71,1k,read,display,Resistor_SMD:R_1206_3216Metric,110.5,105.0,centre,"marking ""102"". "
+R72,1k,read,display,Resistor_SMD:R_1206_3216Metric,113.5,105.0,centre,"marking ""102"". "
+R73,1k,read,display,Resistor_SMD:R_1206_3216Metric,118.2,105.0,centre,"marking ""102"". "
+R74,10k,read,display,Resistor_SMD:R_1206_3216Metric,88.5,109.5,centre,"marking ""103"". "
+R75,100,guess,display,Resistor_SMD:R_1206_3216Metric,93.0,109.5,centre,"marking ""101"". "
+RR8,Resistor network SIP-6,read,display,Resistor_THT:R_Array_SIP6,110.7,73.0,pin 1,"silk ""RR8"""
+RR9,Resistor network SIP-6,read,display,Resistor_THT:R_Array_SIP6,76.2,112.5,pin 1,"silk ""RR9"""
+C29,C (unmarked),guess,drive,Capacitor_SMD:C_1206_3216Metric,104.5,52.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C30,C (unmarked),guess,drive,Capacitor_SMD:C_1206_3216Metric,91.5,49.0,centre,unmarked ceramic chip capacitor; value unknown. 
+R3,unread,guess,drive,Resistor_SMD:R_1206_3216Metric,93.5,56.5,centre,marking not legible. 
+U5,SO-20W IC (marking blank/worn),guess,drive,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,103.5,45.0,centre,likely output latch/driver feeding opto channels
+U6,SO-20W IC (marking blank/worn),guess,drive,Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm,103.5,61.0,centre,likely output latch/driver feeding opto channels
+C15,"Blue disc (capacitor or MOV, unmarked)",guess,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,159.7,24.4,pin 1,blue dipped disc near output connector
+C16,"Blue disc (capacitor or MOV, unmarked)",guess,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,156.4,32.1,pin 1,blue dipped disc near output connector
+C17,"Blue disc (capacitor or MOV, unmarked)",guess,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,156.8,38.0,pin 1,blue dipped disc near output connector
+C18,"Blue disc (capacitor or MOV, unmarked)",guess,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,155.7,85.8,pin 1,blue dipped disc near output connector
+C19,C (unmarked),guess,filter,Capacitor_SMD:C_1206_3216Metric,158.5,71.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C20,C (unmarked),guess,filter,Capacitor_SMD:C_1206_3216Metric,158.5,77.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C22,Blue disc capacitor (Y/X type?),likely,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,164.0,19.0,pin 1,"silk ""C22"", lying flat"
+L1,"Choke, radial",read,filter,Inductor_THT:L_Radial_D7.5mm_P3.50mm_Fastron_07P,166.5,10.0,centre,"silk ""L1""; black ferrite drum, vertical"
+PTC3,PTC thermistor (small yellow disc),likely,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,30.5,113.5,pin 1,"silk ""PTC3"""
+PTC4,"PTC thermistor / disc (yellow, ~20 mm)",likely,filter,Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm,134.9,10.6,pin 1,"silk ""PTC4"". Large yellow disc lying flat over the top heatsink."
+PTC5,PTC thermistor (body hidden under heatsink),guess,filter,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,152.0,12.0,centre,"only silk ""PTC5"" visible; position approximate"
+PTC7,"PTC thermistor / disc (yellow, ~20 mm)",likely,filter,Capacitor_THT:C_Disc_D16.0mm_W5.0mm_P10.00mm,134.2,87.6,pin 1,"silk ""PTC7"". Large yellow disc lying flat."
+R1,unread,guess,filter,Resistor_SMD:R_1206_3216Metric,160.5,6.0,centre,marking not legible. 
+U11,Small SMD device (SOT-23/SOD),guess,filter,Package_TO_SOT_SMD:SOT-23,158.5,66.0,centre,
+C37,"1uF 50V (""1 50S 4K5"")",read,inputs,Capacitor_SMD:CP_Elec_4x5.4,8.0,26.5,centre,
+C38,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,2.5,26.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C39,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,12.5,26.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C40,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,33.0,22.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C41,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,33.0,26.3,centre,unmarked ceramic chip capacitor; value unknown. 
+C42,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,33.0,30.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C43,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,33.0,33.7,centre,unmarked ceramic chip capacitor; value unknown. 
+C44,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,22.5,39.6,centre,unmarked ceramic chip capacitor; value unknown. 
+C45,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,21.0,44.6,centre,unmarked ceramic chip capacitor; value unknown. 
+C46,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,21.0,50.8,centre,unmarked ceramic chip capacitor; value unknown. 
+C47,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,22.0,57.3,centre,unmarked ceramic chip capacitor; value unknown. 
+C48,C (unmarked),guess,inputs,Capacitor_SMD:C_1206_3216Metric,29.5,41.0,centre,unmarked ceramic chip capacitor; value unknown. 
+FT1,3-terminal EMI filter (orange dipped),likely,inputs,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,16.5,26.3,pin 1,"silk ""FT_"" (FT3/FT4 legible; FT1/FT2 order assumed). Murata DSS306-style feed-through filter; centre lead = GND."
+FT2,3-terminal EMI filter (orange dipped),likely,inputs,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,16.5,30.0,pin 1,"silk ""FT_"" (FT3/FT4 legible; FT1/FT2 order assumed). Murata DSS306-style feed-through filter; centre lead = GND."
+FT3,3-terminal EMI filter (orange dipped),likely,inputs,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,16.5,22.5,pin 1,"silk ""FT_"" (FT3/FT4 legible; FT1/FT2 order assumed). Murata DSS306-style feed-through filter; centre lead = GND."
+FT4,3-terminal EMI filter (orange dipped),likely,inputs,Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical,16.5,33.7,pin 1,"silk ""FT_"" (FT3/FT4 legible; FT1/FT2 order assumed). Murata DSS306-style feed-through filter; centre lead = GND."
+R10,10,read,inputs,Resistor_SMD:R_1206_3216Metric,26.5,30.0,centre,"marking ""100"". series 10R after filter"
+R11,4.7k,read,inputs,Resistor_SMD:R_1206_3216Metric,37.2,30.0,centre,"marking ""472"". 4.7k"
+R12,10,read,inputs,Resistor_SMD:R_1206_3216Metric,26.5,33.7,centre,"marking ""100"". series 10R after filter"
+R13,4.7k,read,inputs,Resistor_SMD:R_1206_3216Metric,37.2,33.7,centre,"marking ""472"". 4.7k"
+R14,10k,read,inputs,Resistor_SMD:R_1206_3216Metric,49.5,21.0,centre,"marking ""103"". "
+R15,1k,guess,inputs,Resistor_SMD:R_1206_3216Metric,49.5,23.5,centre,"marking ""102"". "
+R16,47,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,39.5,centre,"marking ""470"". "
+R17,100k,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,42.0,centre,"marking ""104"". "
+R18,47,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,44.5,centre,"marking ""470"". "
+R19,100k,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,47.0,centre,"marking ""104"". "
+R20,47,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,49.5,centre,"marking ""470"". "
+R21,100k,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,52.0,centre,"marking ""104"". "
+R22,47,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,54.5,centre,"marking ""470"". "
+R23,100k,read,inputs,Resistor_SMD:R_1206_3216Metric,16.5,57.0,centre,"marking ""104"". "
+R24,1k,read,inputs,Resistor_SMD:R_1206_3216Metric,33.0,58.0,centre,"marking ""102"". "
+R25,100,read,inputs,Resistor_SMD:R_1206_3216Metric,10.0,61.5,centre,"marking ""1000"". "
+R26,100,read,inputs,Resistor_SMD:R_1206_3216Metric,10.0,64.0,centre,"marking ""1000"". "
+R27,10,read,inputs,Resistor_SMD:R_1206_3216Metric,10.0,66.8,centre,"marking ""100"". "
+R6,10,read,inputs,Resistor_SMD:R_1206_3216Metric,26.5,22.5,centre,"marking ""100"". series 10R after filter"
+R7,4.7k,read,inputs,Resistor_SMD:R_1206_3216Metric,37.2,22.5,centre,"marking ""472"". 4.7k"
+R8,10,read,inputs,Resistor_SMD:R_1206_3216Metric,26.5,26.3,centre,"marking ""100"". series 10R after filter"
+R9,4.7k,read,inputs,Resistor_SMD:R_1206_3216Metric,37.2,26.3,centre,"marking ""472"". 4.7k"
+RR2,Resistor network SIP-9,read,inputs,Resistor_THT:R_Array_SIP9,11.3,34.3,pin 1,"silk ""RR2"""
+RR6,Resistor network SIP-9,read,inputs,Resistor_THT:R_Array_SIP9,40.3,18.3,pin 1,"silk ""RR6"""
+U4,SO-24W IC (marking not legible),guess,inputs,Package_SO:SOIC-24W_7.5x15.4mm_P1.27mm,30.0,48.8,centre,sits between input connector Y3 and the MCU
+C32,C (unmarked),guess,logic,Capacitor_SMD:C_1206_3216Metric,50.5,84.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C33,C (unmarked),guess,logic,Capacitor_SMD:C_1206_3216Metric,63.0,84.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C34,C (unmarked),guess,logic,Capacitor_SMD:C_1206_3216Metric,112.0,95.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C35,C (unmarked),guess,logic,Capacitor_SMD:C_1206_3216Metric,117.0,99.5,centre,unmarked ceramic chip capacitor; value unknown. 
+D2,SMD LED? (translucent body),guess,logic,LED_SMD:LED_1206_3216Metric,54.5,90.0,centre,
+Q1,SOT-23 transistor,guess,logic,Package_TO_SOT_SMD:SOT-23,110.5,98.0,centre,
+R4,220,guess,logic,Resistor_SMD:R_1206_3216Metric,55.0,85.5,centre,"marking ""221"". "
+R5,10k,read,logic,Resistor_SMD:R_1206_3216Metric,116.5,95.5,centre,"marking ""103"". "
+U12,SO-8 IC (marking not legible),guess,logic,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,21.5,88.5,centre,"probably an RS-485/422 line transceiver for Y6: the Y6-side resistors are 2.7k / 100R / 120R / 100R / 2.7k (fail-safe bias, series, termination). Photo 204053 shows its Y6-side pins dull/discoloured."
+U13,SO-8 IC (marking not legible),guess,logic,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,115.5,116.5,centre,next to Z2
+U14,SO-8 IC (marking not legible),guess,logic,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,131.5,117.5,centre,
+U7,SO-14 IC (marking worn),guess,logic,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,48.0,91.0,centre,
+U8,"74HC138? (SO-16, marking 'HC13x' partly legible)",likely,logic,Package_SO:SOIC-16_3.9x9.9mm_P1.27mm,62.0,91.0,centre,
+U9,SO-14 IC (marking worn),guess,logic,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,105.2,95.0,centre,
+C21,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,68.0,49.5,centre,unmarked ceramic chip capacitor; value unknown. crystal load cap (inferred)
+C23,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,77.5,49.5,centre,unmarked ceramic chip capacitor; value unknown. crystal load cap (inferred)
+C24,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,68.0,53.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C25,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,68.0,56.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C26,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,55.5,42.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C27,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,38.5,51.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C28,"1uF 50V (""1 50S 4K5"")",read,mcu,Capacitor_SMD:CP_Elec_4x5.4,75.0,57.5,centre,
+C31,C (unmarked),guess,mcu,Capacitor_SMD:C_1206_3216Metric,46.0,74.5,centre,unmarked ceramic chip capacitor; value unknown. 
+IC12,"Lattice/Vantis ispMACH 4A CPLD (""M4A""), 44-TQFP",likely,mcu,Package_QFP:TQFP-44_10x10mm_P0.8mm,84.0,92.5,centre,"paper label ""IC12 M4A 1.0 10/11/00"": designator IC12, device family M4A (MACH4A), firmware 1.0."
+IC16,Empty 24-pin DIP socket (600 mil),read,mcu,Package_DIP:DIP-24_W15.24mm_Socket,75.8,53.0,pin 1,"silk ""IC16"". Socket unpopulated. On board 2 the clock chip (M48T86) sits here."
+IC3,SO-8 IC (marking not legible; EEPROM likely),read,mcu,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,49.5,75.0,centre,"silk ""IC3"". 8-pin next to MCU: typical serial EEPROM position."
+R2,10M,likely,mcu,Resistor_SMD:R_1206_3216Metric,73.5,49.5,centre,"marking ""106"". 10M across crystal (Pierce oscillator feedback)"
+RR3,Resistor network SIP-9,read,mcu,Resistor_THT:R_Array_SIP9,46.4,80.5,pin 1,"silk ""RR3"""
+RR4,4.7k x8 bussed SIP-9 (Bourns 4609X-101-472LF),likely,mcu,Resistor_THT:R_Array_SIP9,94.5,60.7,pin 1,"body print ""..X-1-472LF""; silk ""RR4"" read from straight-on photo 6322"
+RR7,Resistor network SIP-8,likely,mcu,Resistor_THT:R_Array_SIP8,72.5,80.5,pin 1,"silk ""RR?"" partly visible (assigned RR7)"
+U3,"MC68HC908AZ60ACFU (Motorola/Freescale HC08, 64-QFP)",likely,mcu,Package_QFP:LQFP-64_14x14mm_P0.8mm,52.3,54.3,centre,"Pin 1 (dimple) at the TOP-RIGHT corner, component side: pins 1-16 run right to left along the top, 17-32 down the left. The crystal, PLL filter and PTC0-3 traces agree. Top marking partly scraped off; legible: ""...AZ60ACFU"", ""3K85K"" (mask set). No silk designator visible (may be under the label)."
+XTAL1,"Crystal, HC-49/S (frequency not legible)",read,mcu,Crystal:Crystal_HC49-4H_Vertical,70.0,45.7,centre,"silk ""XTAL1"""
+H1,Mounting hole,read,mech,MountingHole:MountingHole_3.2mm_M3,4.0,18.5,centre,plated mounting hole
+H2,Mounting hole,read,mech,MountingHole:MountingHole_3.2mm_M3,4.6,110.6,centre,plated mounting hole
+H3,Mounting hole,read,mech,MountingHole:MountingHole_3.2mm_M3,157.4,109.8,centre,plated mounting hole
+H4,Mounting hole,read,mech,MountingHole:MountingHole_3.2mm_M3,157.6,19.4,centre,plated mounting hole
+HS1,Heatsink bar (6 x TO-220),read,outputs,,145.0,29.0,centre,"extruded bar, 3 devices each face; drawn on Dwgs.User only"
+HS2,Heatsink bar (6 x TO-220),read,outputs,,145.0,71.0,centre,"extruded bar, 3 devices each face; drawn on Dwgs.User only"
+R100,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,32.1,centre,"marking ""1000"". "
+R101,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,34.5,centre,"marking ""330"". "
+R102,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,35.8,centre,"marking ""821"". opto LED series resistor"
+R103,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,37.8,centre,"marking ""330"". "
+R104,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,40.3,centre,"marking ""1000"". "
+R105,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,43.3,centre,"marking ""821"". opto LED series resistor"
+R106,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,43.9,centre,"marking ""1000"". "
+R107,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,46.4,centre,"marking ""330"". "
+R108,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,49.7,centre,"marking ""821"". opto LED series resistor"
+R109,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,50.5,centre,"marking ""330"". "
+R110,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,52.9,centre,"marking ""1000"". "
+R111,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,57.3,centre,"marking ""821"". opto LED series resistor"
+R112,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,56.7,centre,"marking ""1000"". "
+R113,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,59.1,centre,"marking ""330"". "
+R114,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,65.5,centre,"marking ""821"". opto LED series resistor"
+R115,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,62.3,centre,"marking ""330"". "
+R116,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,64.8,centre,"marking ""1000"". "
+R117,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,70.6,centre,"marking ""821"". opto LED series resistor"
+R118,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,68.7,centre,"marking ""1000"". "
+R119,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,71.1,centre,"marking ""330"". "
+R120,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,78.5,centre,"marking ""821"". opto LED series resistor"
+R121,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,74.2,centre,"marking ""330"". "
+R122,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,76.8,centre,"marking ""1000"". "
+R123,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,83.6,centre,"marking ""821"". opto LED series resistor"
+R124,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,80.4,centre,"marking ""1000"". "
+R125,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,83.0,centre,"marking ""330"". "
+R126,Axial resistor (colour bands not legible),read,outputs,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,114.4,40.2,pin 1,THT resistor between opto rows
+R127,Axial resistor (colour bands not legible),read,outputs,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,114.4,54.0,pin 1,THT resistor between opto rows
+R128,Axial resistor (colour bands not legible),read,outputs,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,114.4,61.8,pin 1,THT resistor between opto rows
+R129,Axial resistor (colour bands not legible),read,outputs,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,114.4,75.3,pin 1,THT resistor between opto rows
+R90,820,likely,outputs,Resistor_SMD:R_1206_3216Metric,115.6,13.3,centre,"marking ""821"". opto LED series resistor; hidden under PD1 shadow, position assumed"
+R91,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,13.3,centre,"marking ""330"". "
+R92,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,16.1,centre,"marking ""1000"". "
+R93,820,likely,outputs,Resistor_SMD:R_1206_3216Metric,115.6,18.8,centre,"marking ""821"". opto LED series resistor; hidden under PD1 shadow, position assumed"
+R94,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,19.7,centre,"marking ""1000"". "
+R95,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,22.4,centre,"marking ""330"". "
+R96,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,24.5,centre,"marking ""821"". opto LED series resistor"
+R97,33,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,25.6,centre,"marking ""330"". "
+R98,100,read,outputs,Resistor_SMD:R_1206_3216Metric,128.9,28.2,centre,"marking ""1000"". "
+R99,820,read,outputs,Resistor_SMD:R_1206_3216Metric,115.6,30.0,centre,"marking ""821"". opto LED series resistor"
+TR1,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,15.4,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR10,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,52.4,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR11,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,64.4,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR12,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,76.0,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR2,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,27.9,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR3,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,39.9,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR4,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,52.4,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR5,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,64.4,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR6,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,134.8,76.0,pin 1,"heatsink column L. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR7,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,15.4,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR8,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,27.9,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+TR9,"Triac, TO-220 (marking hidden by heatsink)",likely,outputs,Package_TO_SOT_THT:TO-220-3_Vertical,150.5,39.9,pin 1,"heatsink column R. Board silk ""TR.."" partly visible (e.g. ""TR10""); numbering here is by position, top-to-bottom, left column first. Heatsinks carry sticker 578221."
+U15,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,13.3,centre,"one of 12 identical isolators, each paired with a triac"
+U16,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,18.8,centre,"one of 12 identical isolators, each paired with a triac"
+U17,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,24.5,centre,"one of 12 identical isolators, each paired with a triac"
+U18,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,30.0,centre,"one of 12 identical isolators, each paired with a triac"
+U19,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,35.8,centre,"one of 12 identical isolators, each paired with a triac"
+U20,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,43.3,centre,"one of 12 identical isolators, each paired with a triac"
+U21,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,49.7,centre,"one of 12 identical isolators, each paired with a triac"
+U22,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,57.3,centre,"one of 12 identical isolators, each paired with a triac"
+U23,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,65.5,centre,"one of 12 identical isolators, each paired with a triac"
+U24,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,70.6,centre,"one of 12 identical isolators, each paired with a triac"
+U25,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,78.5,centre,"one of 12 identical isolators, each paired with a triac"
+U26,"Opto-triac / optocoupler, SMD 4-pin (unmarked)",likely,outputs,Package_SO:SOP-4_3.8x4.1mm_P2.54mm,121.9,83.6,centre,"one of 12 identical isolators, each paired with a triac"
+C1,"Disc capacitor (yellow, standing), value unread",guess,power,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,83.8,6.3,pin 1,yellow dipped disc between C8 and C9
+C10,C (unmarked),guess,power,Capacitor_SMD:C_1206_3216Metric,95.0,20.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C11,"10uF 35V (""10 35s"")",read,power,Capacitor_SMD:CP_Elec_5x5.3,86.5,41.5,centre,
+C12,22uF? 35V (marking partly legible),likely,power,Capacitor_SMD:CP_Elec_6.3x5.4,147.5,112.5,centre,
+C13,10uF 35V,likely,power,Capacitor_SMD:CP_Elec_5x5.3,166.5,115.0,centre,
+C14,"10uF 35V (""10 35S 5G3"")",read,power,Capacitor_SMD:CP_Elec_5x5.3,9.0,106.0,centre,
+C2,"10uF 35V (""10 35S 5G3"")",read,power,Capacitor_SMD:CP_Elec_5x5.3,61.5,112.8,centre,SMD aluminium electrolytic
+C3,"10uF 35V (""10 35 5G3"")",read,power,Capacitor_SMD:CP_Elec_5x5.3,6.5,9.5,centre,SMD aluminium electrolytic
+C4,"Disc capacitor (yellow), value unread",guess,power,Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm,9.5,9.0,centre,small yellow dipped disc next to the electrolytic
+C5,C (unmarked),guess,power,Capacitor_SMD:C_1206_3216Metric,15.0,5.5,centre,unmarked ceramic chip capacitor; value unknown. 
+C6,C (unmarked),guess,power,Capacitor_SMD:C_1206_3216Metric,15.0,10.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C7,C (unmarked),guess,power,Capacitor_SMD:C_1206_3216Metric,95.0,18.0,centre,unmarked ceramic chip capacitor; value unknown. 
+C8,"Electrolytic, ~16 mm dia (marking partly legible: '35'V?)",read,power,Capacitor_THT:CP_Radial_D16.0mm_P7.50mm,68.3,8.8,pin 1,"silk ""C8""; blue sleeve ""Pelcon""? polarity not verified"
+C9,"Electrolytic, ~16 mm dia (marking 'RE A3..')",read,power,Capacitor_THT:CP_Radial_D16.0mm_P7.50mm,90.3,8.5,pin 1,"silk ""C9""; polarity not verified"
+D1,"Diode, SMA-size (unmarked)",guess,power,Diode_SMD:D_SMA,61.0,117.8,centre,
+IC14,TO-220 device (marking hidden; regulator or triac),guess,power,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,139.4,96.1,pin 1,"silk ""IC14"". Lies flat, bolted at (157.1, 99.1) next to Y5B."
+IC5,TO-220 regulator (marking hidden; 78xx-class likely),likely,power,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,89.6,27.8,pin 1,"silk ""IC5"". Lies flat, tab screwed to copper pad at (106.6, 30.3)."
+PD1,Bridge rectifier (SIL-4),likely,power,Diode_THT:Diode_Bridge_Vishay_GBU,108.2,4.0,pin 1,"silk ""PD1"" (Italian ""ponte diodi"" = diode bridge). 4 in-line leads, ~5 mm pitch. Tall black body; photo parallax makes the body appear ~6 mm right of its leads."
+U1,TO-220 regulator (marking hidden),guess,power,Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown,20.3,7.3,pin 1,"no silk visible. Lies flat at top-left, tab screw at (37, 10)."
+U10,SO-8 IC (marking not legible),guess,power,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,12.5,18.5,centre,
+U2,"Regulator, SOT-223 / DPAK (marking hidden)",guess,power,Package_TO_SOT_SMD:SOT-223-3_TabPin2,68.5,112.5,centre,"tab toward top, 3 leads toward bottom edge"

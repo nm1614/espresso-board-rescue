@@ -1,0 +1,50 @@
+# --- machine firmware and chip dumps: never commit these ---
+# They belong to the machine's maker. The game image is built from source.
+*.bin
+*.BIN
+*.rom
+*.hex
+*.ihx
+*.s19
+*.srec
+*.eep
+*.asm
+*.lst
+dumps/
+private/
+
+# --- build output ---
+build/
+build-*/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+*.o
+*.elf
+*.map
+*.gcode
+
+# --- KiCad ---
+*.kicad_prl
+*-backups/
+fp-info-cache
+
+# --- Python, editors, system ---
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# --- secrets ---
+.env
+*.pem
+*.key
+
+# --- Freedoom game data (download it yourself) ---
+*.wad
+*.WAD
